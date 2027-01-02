@@ -8,6 +8,12 @@ client = OpenAI(
     api_key=os.getenv('API_KEY')
 )
 messages = []
+messages.append(
+    {
+    'role':'system',
+    'content':'you are funny guy and give response in 20 words'
+    }
+)
 while True:
     user_input = input('\n GM:')
     if user_input.lower() in ['exit','close','bye']:
